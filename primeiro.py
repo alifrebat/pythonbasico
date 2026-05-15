@@ -56,15 +56,15 @@ print(valor)
     ** -> POTÊNCIA (EXPONENCIAL)
 """
 
-num1 = 10
+num1 = 4
 num2 = 5
 
 print(f"A SOMA ENTRE {num1} + {num2} É {num1 + num2}")
-print(f"A SUBTRAÇÃO ENTRE {num1} + {num2} É {num1 - num2}")
-print(f"A MULTIPLICAÇÃO ENTRE {num1} + {num2} É {num1 * num2}")
-print(f"A DIVISÃO ENTRE {num1} + {num2} É {num1 / num2}")
-print(f"O RESTO DA DIVISÃO {num1} + {num2} É {num1 % num2}")
-print(f"A POTÊNCIA ENTRE {num1} E {num2} É {num1 ** num2}")
+print(f"A SUBTRAÇÃO ENTRE {num1} - {num2} É {num1 - num2}")
+print(f"A MULTIPLICAÇÃO ENTRE {num1} * {num2} É {num1 * num2}")
+print(f"A DIVISÃO ENTRE {num1} / {num2} É {num1 / num2:.2f}")
+print(f"O RESTO DA DIVISÃO {num1} % {num2} É {num1 % num2}")
+print(f"A POTÊNCIA ENTRE {num1} ** {num2} É {num1 ** num2:.2f}")
 
 
 
